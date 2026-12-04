@@ -152,3 +152,6 @@ body.motion-paused .energy-device,body.motion-paused .energy-orbit,body.motion-p
 @keyframes tt-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion:reduce){.twintrust-scene .tt-stream,.twintrust-scene .tt-float{animation:none!important}}
 body.motion-paused .twintrust-scene .tt-stream,body.motion-paused .twintrust-scene .tt-float{animation-play-state:paused!important}
+
+/* Learning experiments reuse the responsive project cards. */
+.learning-projects{margin-top:64px}.learning-project-intro{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 24px}.learning-projects .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:700px){.learning-projects{margin-top:45px}.learning-projects .project-grid{grid-template-columns:1fr}}

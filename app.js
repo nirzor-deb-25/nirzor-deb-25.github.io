@@ -264,26 +264,6 @@ const projects = [
     "explore": "Explore the source code and project documentation on GitHub."
   },
   {
-    "id": "thermalpredict",
-    "name": "STM32 ThermalPredict",
-    "type": "ml",
-    "label": "SENSOR INTELLIGENCE",
-    "repo": "stm32-thermalpredict",
-    "tags": [
-      "BME280",
-      "Ridge regression",
-      "STM32"
-    ],
-    "description": "Temperature forecasting on STM32 using BME280 measurements, ridge regression, and on-device verification.",
-    "focus": [
-      "Temperature measurements using a BME280 sensor.",
-      "Ridge-regression temperature forecasting.",
-      "On-device verification of embedded deployment."
-    ],
-    "explore": "Explore the sensor-to-model workflow and verification documentation.",
-    "visual": "thermal"
-  },
-  {
     "id": "boostconverterml",
     "name": "BoostConverterML",
     "type": "ml",
@@ -323,13 +303,20 @@ const projects = [
     "explore": "Review the physics model, host-to-board UART workflow and validation limitations on GitHub.",
     "visual": "ev"
   }
-  ,{
+];
+const learningProjects = [
+  {
     "id": "twintrust",
     "name": "TwinTrust — IoT Data Quality & Digital Twins",
     "type": "protocols",
     "label": "STM32 / IOT DATA QUALITY",
     "repo": "twintrust-project",
-    "tags": ["STM32F407", "BME280", "MQTT", "Python"],
+    "tags": [
+      "STM32F407",
+      "BME280",
+      "MQTT",
+      "Python"
+    ],
     "description": "Educational STM32 and BME280 IoT prototype exploring sensor noise, filtering, missing data, stale readings and basic forecasting.",
     "focus": [
       "Read BME280 temperature, humidity and pressure via I2C on STM32F407.",
@@ -338,6 +325,26 @@ const projects = [
     ],
     "explore": "Explore the firmware, Python gateway, backend, sensor-quality processing, dashboard and tests.",
     "visual": "twintrust"
+  },
+  {
+    "id": "thermalpredict",
+    "name": "STM32 ThermalPredict",
+    "type": "ml",
+    "label": "SENSOR INTELLIGENCE",
+    "repo": "stm32-thermalpredict",
+    "tags": [
+      "BME280",
+      "Ridge regression",
+      "STM32"
+    ],
+    "description": "Temperature forecasting on STM32 using BME280 measurements, ridge regression, and on-device verification.",
+    "focus": [
+      "Temperature measurements using a BME280 sensor.",
+      "Ridge-regression temperature forecasting.",
+      "On-device verification of embedded deployment."
+    ],
+    "explore": "Explore the sensor-to-model workflow and verification documentation.",
+    "visual": "thermal"
   }
 ];
 
@@ -598,8 +605,8 @@ function twintrustVisual(){
 }
 
 const grid=document.getElementById('project-grid');
-if(grid){
 function projectCard(p,i){return `<article class="project-card reveal" data-category="${p.type}"><div class="project-visual"><span class="visual-label">${p.label}</span>${p.visual==='twintrust'?twintrustVisual():['boost','ev'].includes(p.visual)?energyProjectVisual(p.visual):['arduino-lab','nfc-attendance'].includes(p.visual)?newProjectVisual(p.visual):p.type==='foundation'?foundationVisual(p.visual):p.type==='peripherals'?peripheralVisual(p.visual):p.type==='drivers'?driverVisual(p.visual):['rtos','protocols'].includes(p.type)?systemProjectVisual(p.id):p.type==='ml'?mlProjectVisual(p.id):visual(p.visual)}<span class="visual-caption">ILLUSTRATIVE ${p.visual==='motion'||p.visual==='thermal'?'SIGNAL':'WORKFLOW'}</span></div><div class="project-body"><span class="project-index">${String(i+1).padStart(2,'0')} / ${p.label}</span><h4>${p.name}</h4><p>${p.description}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="project-links"><button type="button" data-project="${p.id}" aria-label="Read project notes for ${p.name}">Project notes ↗</button>${p.repo?`<a href="https://github.com/nirzor-deb-25/${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="View ${p.name} repository on GitHub">GitHub ↗</a>`:`<span class="repo-pending">Repository link pending</span>`}</div></div></article>`;}
+if(grid){
 grid.innerHTML=projectGroups.map(group=>{
   const items=projects.filter(p=>p.type===group.id);
   return `<section class="project-group" data-group="${group.id}" aria-labelledby="group-${group.id}"><div class="project-group-heading"><h3 id="group-${group.id}">${group.name}</h3><span>${items.length} project${items.length===1?'':'s'}</span></div><div class="project-grid">${items.map(p=>projectCard(p,projects.indexOf(p))).join('')}</div></section>`;
@@ -607,12 +614,18 @@ grid.innerHTML=projectGroups.map(group=>{
 document.querySelector('.filters').innerHTML=`<button class="selected" data-filter="all" aria-pressed="true">All work <span>${projects.length}</span></button>`+projectGroups.map(group=>`<button data-filter="${group.id}" aria-pressed="false">${group.name}</button>`).join('');
 document.getElementById('project-count').textContent=`${projects.length} projects`;
 
-
+}
+const learningGrid=document.getElementById('learning-project-grid');
+if(learningGrid){
+  learningGrid.innerHTML=learningProjects.map((p,i)=>projectCard(p,i)).join('');
+}
+const cardGrid=grid||learningGrid;
+if(cardGrid){
 const dialog=document.getElementById('project-dialog');
 let dialogTrigger;
-grid.addEventListener('click',event=>{
+cardGrid.addEventListener('click',event=>{
   const button=event.target.closest('[data-project]');if(!button)return;
-  const p=projects.find(project=>project.id===button.dataset.project);if(!p)return;
+  const p=[...projects,...learningProjects].find(project=>project.id===button.dataset.project);if(!p)return;
   dialogTrigger=button;
   document.getElementById('dialog-content').innerHTML=`<h2 class="dialog-content-title" id="dialog-title">${p.name}</h2><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><p class="dialog-intro">${p.description}</p><h3 class="dialog-subheading">PROJECT FOCUS</h3><ul class="dialog-list">${p.focus.map(s=>`<li>${s}</li>`).join('')}</ul><h3 class="dialog-subheading">EXPLORE THE IMPLEMENTATION</h3><p class="dialog-intro">${p.explore}</p>${p.repo?`<a class="button primary" href="https://github.com/nirzor-deb-25/${p.repo}" target="_blank" rel="noopener noreferrer">Open repository <span aria-hidden="true">↗</span></a>`:`<p class="repo-pending">Repository URL not yet verified.</p>`}<p class="dialog-note">The repository contains the source and documentation. Card graphics illustrate the topic and do not represent measured test results.</p>`;
   dialog.showModal();
@@ -621,7 +634,7 @@ document.getElementById('close-dialog').addEventListener('click',()=>dialog.clos
 dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 dialog.addEventListener('close',()=>{if(dialogTrigger)dialogTrigger.focus();});
 
-document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
+if(grid)document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{
   document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('selected',b===button);b.setAttribute('aria-pressed',String(b===button));});
   let count=0;document.querySelectorAll('.project-card').forEach(card=>{const visible=button.dataset.filter==='all'||card.dataset.category===button.dataset.filter;card.hidden=!visible;if(visible){count++;card.classList.add('visible');}});
   document.querySelectorAll('.project-group').forEach(group=>{group.hidden=button.dataset.filter!=='all'&&group.dataset.group!==button.dataset.filter;});

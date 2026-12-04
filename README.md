@@ -10,7 +10,7 @@
 
 I'm Nirzor Deb, an engineering student at **LAB University of Applied Sciences, Finland**, focused on **embedded systems, low-level firmware, IoT and on-device intelligence**.
 
-This website brings together **16 selected projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, real-time systems, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
+This website brings together **14 selected projects and 2 learning projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, real-time systems, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
 
 I am interested in **embedded software and firmware internship opportunities**, as well as industry-oriented bachelor's thesis projects.
 
@@ -47,7 +47,6 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | Project | Focus | Source |
 | --- | --- | --- |
 | **NFC-Based Attendance System** | NFC identification, embedded connectivity and attendance recording workflow | [Repository](https://github.com/nirzor-deb-25/NFC-BASED-ATTENDANCE-SYSTEM) |
-| **TwinTrust — IoT Data Quality & Digital Twins** | Sensor-data validation and quality monitoring in an educational IoT prototype | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
 
 ### 05 — Embedded machine learning & intelligent power systems
 
@@ -55,11 +54,19 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | --- | --- | --- |
 | **STM32 MotionSense** | Accelerometer-based motion classification and on-device ML exploration | [Repository](https://github.com/nirzor-deb-25/stm32-motionsense) |
 | **STM32 MachineGuard Lite** | Vibration analysis and anomaly-detection exploration | [Repository](https://github.com/nirzor-deb-25/stm32-machineguard-lite) |
-| **STM32 ThermalPredict** | BME280 temperature measurements and predictive modeling | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
 | **BoostConverterML** | ML-based analysis using simulated boost-converter data; not a validated physical closed-loop controller | [Repository](https://github.com/nirzor-deb-25/BoostConverterML) |
 | **STM32-EV-Climbing-Power-ML** | Experimental EV climbing-power estimation using synthetic acceleration inputs | [Repository](https://github.com/nirzor-deb-25/STM32-EV-Climbing-Power-ML) |
 
-**Total: 16 curated projects.** Project maturity, hardware verification and test coverage vary; consult each repository for the available evidence.
+**Total: 14 selected projects.** Project maturity, hardware verification and test coverage vary; consult each repository for the available evidence.
+
+## Learning projects & experiments
+
+| Project | Focus | Source |
+| --- | --- | --- |
+| **TwinTrust — IoT Data Quality & Digital Twins** | Sensor-data validation and quality monitoring in an educational IoT prototype | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
+| **STM32 ThermalPredict** | BME280 temperature measurements and predictive modeling | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
+
+These two educational prototypes are displayed on the Learning page rather than the selected engineering projects gallery.
 
 ## Technical areas
 

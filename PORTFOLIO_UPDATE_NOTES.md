@@ -1,3 +1,9 @@
+# Portfolio update — December 4, 2026
+
+- Moved TwinTrust and STM32 ThermalPredict to Learning Projects & Experiments.
+- Projects now displays 14 entries; Learning displays 2 additional entries with their original illustrations, notes and GitHub links.
+- Updated homepage counts and README. No projects deleted.
+
 # Portfolio update — November 21, 2026
 
 Updated from the previously generated 15-project package to **16 selected projects**. All earlier selected projects are retained, and the TwinTrust project is added under Protocols & IoT. No unrelated projects added.
