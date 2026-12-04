@@ -2,7 +2,7 @@
 
 **Build. Debug. Understand.**
 
-[View Portfolio](https://nirzor-deb-25.github.io/) · [Explore Projects](https://nirzor-deb-25.github.io/projects.html) · [GitHub Profile](https://github.com/nirzor-deb-25) · [LinkedIn](https://www.linkedin.com/in/nirzor-deb-opi-635846336/)
+[View Portfolio](https://nirzor-deb-25.github.io/) · [Explore Projects](https://nirzor-deb-25.github.io/projects.html) · [Learning & Experiments](https://nirzor-deb-25.github.io/learning.html#learning-projects-title) · [GitHub Profile](https://github.com/nirzor-deb-25) · [LinkedIn](https://www.linkedin.com/in/nirzor-deb-opi-635846336/)
 
 ---
 
@@ -15,6 +15,14 @@ This website brings together **14 selected projects and 2 learning projects** in
 I am interested in **embedded software and firmware internship opportunities**, as well as industry-oriented bachelor's thesis projects.
 
 > **Portfolio principle:** The source repositories and their documentation are the references for implementation, testing and measured results. The website's animated diagrams are explanatory illustrations, not live hardware data or engineering measurements.
+
+## Portfolio at a glance
+
+| Section | Contents |
+| --- | --- |
+| [Projects](https://nirzor-deb-25.github.io/projects.html) | 14 selected projects across six categories |
+| [Learning](https://nirzor-deb-25.github.io/learning.html) | 2 educational projects, certificates, training and future learning goals |
+| **Total** | **16 projects and experiments** |
 
 ## Selected engineering projects
 
@@ -34,21 +42,26 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | **UART Firmware Bootloader** | Firmware transfer over UART, flash programming and application startup | [Repository](https://github.com/nirzor-deb-25/stm32_uart_bootloader) |
 | **Arduino Projects — Wokwi Simulations** | Arduino-based exercises with sensors, motors, displays and simulated circuits | [Repository](https://github.com/nirzor-deb-25/Arduino-Projects-) |
 
-### 03 — Drivers, debugging & real-time systems
+### 03 — Drivers & debugging
 
 | Project | Focus | Source |
 | --- | --- | --- |
 | **SPI LIS3DSH Sensor Driver** | SPI peripheral communication and accelerometer interfacing | [Repository](https://github.com/nirzor-deb-25/stm32_spi_lis3dsh) |
 | **Cortex-M4 HardFault Debugging** | Fault registers, exception context, GDB/SWD and root-cause analysis | [Repository](https://github.com/nirzor-deb-25/stm32_hardfault_debug) |
+
+### 04 — RTOS
+
+| Project | Focus | Source |
+| --- | --- | --- |
 | **FreeRTOS Sensor System** | Task scheduling, sensor acquisition and real-time multitasking | [Repository](https://github.com/nirzor-deb-25/stm32_freertos_sensor_system) |
 
-### 04 — IoT & connected systems
+### 05 — Protocols & IoT
 
 | Project | Focus | Source |
 | --- | --- | --- |
 | **NFC-Based Attendance System** | NFC identification, embedded connectivity and attendance recording workflow | [Repository](https://github.com/nirzor-deb-25/NFC-BASED-ATTENDANCE-SYSTEM) |
 
-### 05 — Embedded machine learning & intelligent power systems
+### 06 — Embedded machine learning
 
 | Project | Focus | Source |
 | --- | --- | --- |
@@ -63,10 +76,10 @@ I am interested in **embedded software and firmware internship opportunities**, 
 
 | Project | Focus | Source |
 | --- | --- | --- |
-| **TwinTrust — IoT Data Quality & Digital Twins** | Sensor-data validation and quality monitoring in an educational IoT prototype | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
-| **STM32 ThermalPredict** | BME280 temperature measurements and predictive modeling | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
+| **TwinTrust — IoT Data Quality & Digital Twins** | STM32F407, BME280 and MQTT; sensor noise, filtering, missing or stale data and basic forecasting | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
+| **STM32 ThermalPredict** | BME280 measurements, ridge regression, temperature forecasting and on-device verification | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
 
-These two educational prototypes are displayed on the Learning page rather than the selected engineering projects gallery.
+These two educational prototypes are displayed in [Learning Projects & Experiments](https://nirzor-deb-25.github.io/learning.html#learning-projects-title), rather than the selected engineering projects gallery. Both retain their original repository links and project notes.
 
 ## Technical areas
 
@@ -84,7 +97,7 @@ The portfolio is a lightweight, multi-page **HTML, CSS and JavaScript** site des
 
 - An interactive **CSS 3D STM32 Discovery-inspired board** with rotation and hardware visualization modes.
 - Animated technical illustrations for selected projects, including IoT and embedded ML workflows.
-- A searchable-by-category project browsing experience with filters and project detail dialogs.
+- A category-filtered project browsing experience with filters and project detail dialogs.
 - Dedicated **Home**, **Projects**, **About**, **Toolkit**, **Learning** and **Contact** pages.
 - Responsive layouts, accessible navigation, reduced-motion support and motion controls.
 - Direct links to project source repositories and professional profiles.
@@ -99,14 +112,15 @@ nirzor-deb-25.github.io/
 ├── projects.html               # Project gallery and category filters
 ├── about.html                  # Background and interests
 ├── toolkit.html                # Technical tools and hardware
-├── learning.html               # Learning focus and development goals
+├── learning.html               # Training, goals and learning project gallery
 ├── contact.html                # Contact and profile links
 ├── styles.css                  # Theme, layout, responsive styles and 3D visuals
-├── app.js                      # Project records, filtering and site interactions
+├── app.js                      # Selected and learning project records, filters and interactions
 ├── hardware.js                 # Interactive hardware presentation
 ├── nirzor.jpg                  # Portrait image
 ├── nirzor-portrait-3d.png      # Stylized portrait asset
 ├── favicon.svg                 # Site icon
+├── CREDITS.md                  # Asset and implementation credits
 ├── .nojekyll                   # Disable Jekyll processing on GitHub Pages
 └── README.md                   # Project overview and setup guide
 ```
@@ -144,6 +158,8 @@ Reference: [GitHub Pages documentation](https://docs.github.com/en/pages/getting
 | What you want to update | File |
 | --- | --- |
 | Project title, category, tags, description or GitHub link | `app.js` — `projects` and `projectGroups` |
+| Learning project title, tags, description or GitHub link | `app.js` — `learningProjects` |
+| Learning project section and initial count | `learning.html` |
 | Homepage introduction and featured sections | `index.html` |
 | Project listing layout and initial counts | `projects.html` |
 | Background, tools, learning goals or contact details | `about.html`, `toolkit.html`, `learning.html`, `contact.html` |
@@ -151,14 +167,14 @@ Reference: [GitHub Pages documentation](https://docs.github.com/en/pages/getting
 | 3D hardware interactions | `hardware.js` |
 | Portrait assets | `nirzor.jpg`, `nirzor-portrait-3d.png` |
 
-When changing the project inventory, check the project count shown on the homepage and project listing. Ensure every portfolio link points to the intended repository and each description matches the available code or documentation.
+When changing the project inventory, check the selected project count on the homepage and Projects page, and the learning project count on the Learning page. Ensure every portfolio link points to the intended repository and each description matches the available code or documentation.
 
 ## Engineering integrity & current limitations
 
 - The portfolio represents **learning and project work**, with different levels of implementation and validation across projects.
 - AI-assisted development may have been used in project planning or implementation. Source comprehension, independent debugging and reproducible testing remain important development goals.
 - The BoostConverterML and EV climbing-power studies use simulated or synthetic data; they are **not presented as field-validated industrial controllers**.
-- TwinTrust is an educational sensor-data quality prototype, **not a certified industrial safety product**.
+- TwinTrust is an educational sensor-data quality prototype, **not a certified industrial safety product**. STM32 ThermalPredict is a learning experiment in temperature forecasting, not a production forecasting system.
 - Website animations visualize concepts and do not establish physical-system performance.
 - The website does not require a backend or collect messages through a hosted form; contact links open external destinations or the visitor's email application.
 
