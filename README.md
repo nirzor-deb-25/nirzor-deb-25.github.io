@@ -1,4 +1,4 @@
-# Nirzor Deb | Embedded Systems, Firmware & IoT Portfolio
+# Nirzor Deb | Embedded Software, Firmware, IoT & Software Testing Portfolio
 
 **Build. Debug. Understand.**
 
@@ -8,11 +8,11 @@
 
 ## About this portfolio
 
-I'm Nirzor Deb, an engineering student at **LAB University of Applied Sciences, Finland**, focused on **embedded systems, low-level firmware, IoT and on-device intelligence**.
+I'm Nirzor Deb, an engineering student at **LAB University of Applied Sciences, Finland**, focused on **embedded software, low-level firmware and IoT**, with additional hands-on work in **software testing and quality assurance**.
 
-This website brings together **11 selected projects and 6 learning projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, real-time systems, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
+This website brings together **11 selected projects and 6 learning projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, FreeRTOS, software testing, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
 
-I am interested in **embedded software and firmware internship opportunities**, as well as industry-oriented bachelor's thesis projects.
+I am seeking **embedded software, firmware and embedded software testing internships**, as well as industry-oriented bachelor's thesis opportunities in Finland.
 
 > **Portfolio principle:** The source repositories and their documentation are the references for implementation, testing and measured results. The website's animated diagrams are explanatory illustrations, not live hardware data or engineering measurements.
 
@@ -30,7 +30,7 @@ I am interested in **embedded software and firmware internship opportunities**, 
 
 | Project | Focus | Source |
 | --- | --- | --- |
-| **Utility Library Testing & CI/CD Automation** | 106 Vitest tests for 10 JavaScript utility functions, boundary/regression testing and four defect fixes; CI/CD and coverage integration in progress | [Repository](https://github.com/nirzor-deb-25/utility-library-testing) |
+| **Utility Library Testing & CI/CD Automation** | 106 Vitest unit tests across 10 JavaScript utility functions; boundary-value and regression testing; four defects identified and fixed. GitHub Actions and coverage reporting are being finalized | [Repository](https://github.com/nirzor-deb-25/utility-library-testing) |
 
 ### 01 — C programming & low-level fundamentals
 
@@ -80,7 +80,6 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | --- | --- | --- |
 | **TwinTrust — IoT Data Quality & Digital Twins** | STM32F407, BME280 and MQTT; sensor noise, filtering, missing or stale data and basic forecasting | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
 | **STM32 ThermalPredict** | BME280 measurements, ridge regression, temperature forecasting and on-device verification | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
-
 | **Custom Memory Allocator in C** | Memory pools, heap allocation, splitting/coalescing and allocator testing | [Repository](https://github.com/nirzor-deb-25/embedded-c-memory-allocator-) |
 | **BoostConverterML** | ML-based analysis using simulated boost-converter data; not a validated physical closed-loop controller | [Repository](https://github.com/nirzor-deb-25/BoostConverterML) |
 | **STM32-EV-Climbing-Power-ML** | Experimental EV climbing-power estimation using synthetic acceleration inputs | [Repository](https://github.com/nirzor-deb-25/STM32-EV-Climbing-Power-ML) |
@@ -97,7 +96,7 @@ These six learning projects are displayed in [Learning Projects & Experiments](h
 - **Software testing:** Vitest unit tests, boundary cases, regression testing, defect tracking and GitHub Actions integration in progress.
 - **IoT and experimentation:** ESP32/Arduino-related work, NFC, sensor-data handling, Wokwi simulation and introductory embedded ML.
 
-The list reflects the subject areas represented by the portfolio. It is **not** a claim of expert proficiency in every technology.
+The list reflects the subject areas represented by the portfolio, including the Utility Library Testing project. It is **not** a claim of expert proficiency in every technology.
 
 ## Website experience
 
@@ -188,7 +187,7 @@ When changing the project inventory, check the selected project count on the hom
 
 ## Contact & opportunities
 
-I welcome conversations about **embedded software, firmware development, IoT, industrial electronics, internships and bachelor's thesis collaboration**.
+I welcome conversations about **embedded software, firmware development, software testing, IoT, industrial electronics, Spring/Summer 2027 internships and bachelor's thesis collaboration**.
 
 - **Portfolio:** https://nirzor-deb-25.github.io/
 - **GitHub:** https://github.com/nirzor-deb-25
