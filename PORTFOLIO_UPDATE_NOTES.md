@@ -1,3 +1,16 @@
+# Portfolio update — December 8, 2026 (MachineGuard move)
+
+- Moved STM32 MachineGuard Lite from Selected Projects to Learning Projects & Experiments, retaining its illustration, project notes and GitHub repository link.
+- Updated totals: 11 selected projects and 6 learning projects (17 total).
+- Preserved Software Testing & Quality Assurance and all other sections.
+
+# Portfolio update — December 8, 2026
+
+- Added a Software Testing & Quality Assurance gallery with the Utility Library Testing & CI/CD Automation project, its GitHub link and an illustrative test-workflow graphic.
+- Moved Custom Memory Allocator in C, BoostConverterML and STM32-EV-Climbing-Power-ML to Learning Projects & Experiments, retaining their notes and repository links.
+- Updated counts: 12 selected projects and 5 learning projects (17 total).
+- GitHub Actions and coverage reporting are described as in progress.
+
 # Portfolio update — December 4, 2026
 
 - Moved TwinTrust and STM32 ThermalPredict to Learning Projects & Experiments.

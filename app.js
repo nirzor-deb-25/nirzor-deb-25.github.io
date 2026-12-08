@@ -3,6 +3,10 @@
 // Edit these groups and project records to update the portfolio.
 const projectGroups = [
   {
+    "id": "testing",
+    "name": "Software Testing & Quality Assurance"
+  },
+  {
     "id": "foundation",
     "name": "Foundation"
   },
@@ -29,24 +33,24 @@ const projectGroups = [
 ];
 const projects = [
   {
-    "id": "allocator",
-    "name": "Custom Memory Allocator in C",
-    "type": "foundation",
-    "label": "C / MEMORY MANAGEMENT",
-    "repo": "embedded-c-memory-allocator-",
+    "id": "utility-library-testing",
+    "name": "Utility Library Testing & CI/CD Automation",
+    "type": "testing",
+    "label": "SOFTWARE TESTING / VITEST",
+    "repo": "utility-library-testing",
     "tags": [
-      "C",
-      "Memory pools",
-      "Testing"
+      "Vitest",
+      "Unit Testing",
+      "Regression Testing"
     ],
-    "description": "Three progressively developed memory allocators: fixed pools, a split/coalesce heap, and a hardened implementation.",
+    "description": "Wrote 106 Vitest unit tests for 10 JavaScript utility functions; identified and fixed four defects. GitHub Actions and coverage reporting are in progress.",
     "focus": [
-      "Fixed-size memory-pool allocation.",
-      "General-purpose heap with block splitting and coalescing.",
-      "A hardened version with calloc/realloc, thread safety, and corruption detection, supported by tests and benchmarks."
+      "Designed tests covering valid and invalid inputs, boundary cases and regression behavior.",
+      "Identified and fixed four defects, with issue tracking and regression tests.",
+      "Exploring GitHub Actions and coverage reporting; automation integration is still in progress."
     ],
-    "explore": "Explore the allocator versions, memory-bug demos, and test/benchmark code.",
-    "visual": "memory"
+    "explore": "Review the unit tests, defect fixes, and current automation progress in the repository.",
+    "visual": "testing"
   },
   {
     "id": "register-led",
@@ -243,7 +247,9 @@ const projects = [
     ],
     "explore": "Explore the model workflow, firmware structure, and deployment notes in the repository.",
     "visual": "motion"
-  },
+  }
+];
+const learningProjects = [
   {
     "id": "machineguard",
     "name": "STM32 MachineGuard Lite",
@@ -263,48 +269,6 @@ const projects = [
     "visual": "motion",
     "explore": "Explore the source code and project documentation on GitHub."
   },
-  {
-    "id": "boostconverterml",
-    "name": "BoostConverterML",
-    "type": "ml",
-    "label": "POWER ELECTRONICS / ML",
-    "repo": "BoostConverterML",
-    "tags": [
-      "Power electronics",
-      "Machine learning",
-      "Boost converter"
-    ],
-    "description": "Python boost-converter simulation and Random Forest voltage estimation, alongside separate STM32F407 controller tests with synthetic inputs.",
-    "focus": [
-      "Generate simulated converter values and train a Random Forest voltage estimator.",
-      "Test feedforward plus PI duty commands on STM32F407 using synthetic values supplied through ST-LINK.",
-      "Simulation and firmware tests are separate; this is not a physical closed-loop converter."
-    ],
-    "explore": "Review the simulation assumptions, ML evaluation and STM32 controller test procedure on GitHub.",
-    "visual": "boost"
-  },
-  {
-    "id": "ev-climbing",
-    "name": "STM32-EV-Climbing-Power-ML",
-    "type": "ml",
-    "label": "STM32 / EV POWER",
-    "repo": "STM32-EV-Climbing-Power-ML",
-    "tags": [
-      "STM32",
-      "Electric vehicles",
-      "Machine learning"
-    ],
-    "description": "STM32F439ZI and Python prototype estimating road inclination and uphill EV power using synthetic accelerometer inputs and Ridge regression.",
-    "focus": [
-      "Generate synthetic acceleration inputs and estimate inclination using a fixed Ridge model on STM32.",
-      "Calculate climbing force, battery power and uphill energy using vehicle parameters.",
-      "Educational simulation: no real vehicle data or physical accelerometer; Python orchestrates board commands."
-    ],
-    "explore": "Review the physics model, host-to-board UART workflow and validation limitations on GitHub.",
-    "visual": "ev"
-  }
-];
-const learningProjects = [
   {
     "id": "twintrust",
     "name": "TwinTrust — IoT Data Quality & Digital Twins",
@@ -345,6 +309,66 @@ const learningProjects = [
     ],
     "explore": "Explore the sensor-to-model workflow and verification documentation.",
     "visual": "thermal"
+  },
+  {
+    "id": "allocator",
+    "name": "Custom Memory Allocator in C",
+    "type": "foundation",
+    "label": "C / MEMORY MANAGEMENT",
+    "repo": "embedded-c-memory-allocator-",
+    "tags": [
+      "C",
+      "Memory pools",
+      "Testing"
+    ],
+    "description": "Three progressively developed memory allocators: fixed pools, a split/coalesce heap, and a hardened implementation.",
+    "focus": [
+      "Fixed-size memory-pool allocation.",
+      "General-purpose heap with block splitting and coalescing.",
+      "A hardened version with calloc/realloc, thread safety, and corruption detection, supported by tests and benchmarks."
+    ],
+    "explore": "Explore the allocator versions, memory-bug demos, and test/benchmark code.",
+    "visual": "memory"
+  },
+  {
+    "id": "boostconverterml",
+    "name": "BoostConverterML",
+    "type": "ml",
+    "label": "POWER ELECTRONICS / ML",
+    "repo": "BoostConverterML",
+    "tags": [
+      "Power electronics",
+      "Machine learning",
+      "Boost converter"
+    ],
+    "description": "Python boost-converter simulation and Random Forest voltage estimation, alongside separate STM32F407 controller tests with synthetic inputs.",
+    "focus": [
+      "Generate simulated converter values and train a Random Forest voltage estimator.",
+      "Test feedforward plus PI duty commands on STM32F407 using synthetic values supplied through ST-LINK.",
+      "Simulation and firmware tests are separate; this is not a physical closed-loop converter."
+    ],
+    "explore": "Review the simulation assumptions, ML evaluation and STM32 controller test procedure on GitHub.",
+    "visual": "boost"
+  },
+  {
+    "id": "ev-climbing",
+    "name": "STM32-EV-Climbing-Power-ML",
+    "type": "ml",
+    "label": "STM32 / EV POWER",
+    "repo": "STM32-EV-Climbing-Power-ML",
+    "tags": [
+      "STM32",
+      "Electric vehicles",
+      "Machine learning"
+    ],
+    "description": "STM32F439ZI and Python prototype estimating road inclination and uphill EV power using synthetic accelerometer inputs and Ridge regression.",
+    "focus": [
+      "Generate synthetic acceleration inputs and estimate inclination using a fixed Ridge model on STM32.",
+      "Calculate climbing force, battery power and uphill energy using vehicle parameters.",
+      "Educational simulation: no real vehicle data or physical accelerometer; Python orchestrates board commands."
+    ],
+    "explore": "Review the physics model, host-to-board UART workflow and validation limitations on GitHub.",
+    "visual": "ev"
   }
 ];
 
@@ -599,13 +623,18 @@ function energyProjectVisual(kind){
  return `<svg class="energy-scene" viewBox="0 0 360 195" role="img" aria-label="Animated isometric illustration of ${name}"><defs><linearGradient id="energy-${kind}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5f479"/><stop offset="1" stop-color="#4b966e"/></linearGradient></defs><g class="energy-orbit"><ellipse cx="180" cy="112" rx="147" ry="62" fill="none" stroke="#9dd968" stroke-opacity=".25" stroke-dasharray="4 8"/><ellipse cx="180" cy="112" rx="118" ry="45" fill="none" stroke="#9dd968" stroke-opacity=".13"/></g><g class="energy-device"><path d="M62 99L172 42 298 101 186 163Z" fill="#295c3b" stroke="#c3e889" stroke-width="1.5"/><path d="M62 99v19l124 65v-20z" fill="#102d21" stroke="#67935b"/><path d="M186 163v20l112-62v-20z" fill="#183f2c" stroke="#67935b"/><path d="M87 101l85-43 99 44-86 46z" fill="#0e241c" stroke="#81aa62"/><path d="M105 103l69-35 80 35-69 36z" fill="none" stroke="#8bc777" stroke-dasharray="4 5"/><g class="energy-chip"><path d="M139 103l35-18 46 20-36 20z" fill="url(#energy-${kind})"/><path d="M139 103v12l45 22v-12z" fill="#477c4c"/><path d="M184 125v12l36-20v-12z" fill="#2b6542"/></g><g class="energy-pulse"><path d="M83 94l27-13 24 10m83 29 21-11 31 12" fill="none" stroke="#d8ff87" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="20" y="28" fill="#d4ff8d" font-size="12" font-family="monospace">${name}</text><text x="275" y="35" fill="#a9ce96" font-size="10" font-family="monospace">${symbol}</text><text x="19" y="181" fill="#8fbf8d" font-size="9" font-family="monospace">ILLUSTRATIVE SYSTEM MODEL</text></svg>`;
 }
 
+// Decorative schematic of the testing workflow; not a screenshot or measured coverage.
+function softwareTestingVisual(){
+ return `<svg class="testing-scene" viewBox="0 0 360 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric illustration of test cases, code validation and a passing test result"><defs><linearGradient id="testpanel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d4730"/><stop offset="1" stop-color="#0c2118"/></linearGradient></defs><ellipse cx="179" cy="158" rx="144" ry="19" fill="#07140c" opacity=".20"/><path d="M37 125 163 66l159 60-129 66z" fill="#23452c" stroke="#8ebb65" opacity=".7"/><g class="test-card-float"><path d="M77 81 206 53l92 35-131 31z" fill="url(#testpanel)" stroke="#a6d77e" stroke-width="1.5"/><path d="M77 81v58l90 37v-57z" fill="#102a1b" stroke="#6e9a63"/><path d="M167 119v57l131-36V88z" fill="#183927" stroke="#6e9a63"/><path d="M94 87l106-24 75 28-106 25z" fill="#10251a" stroke="#b0da82"/><path d="m107 89 9 3 6-10m4 14 9 3 6-10m4 14 9 3 6-10" fill="none" stroke="#d5ff82" stroke-width="2"/><path d="m160 93 66-15m-62 24 83-18m-78 27 66-15" stroke="#8abf8d" stroke-width="2" opacity=".75"/><path d="m180 132 75-20m-72 31 56-15" stroke="#d5ff82" stroke-width="2"/><text x="184" y="159" fill="#a5d89d" font-size="9" font-family="monospace">TEST / PASS</text></g><g class="test-pulse"><circle cx="300" cy="46" r="24" fill="#193e28" stroke="#a8d87a"/><path d="m287 46 8 8 18-21" fill="none" stroke="#d3ff8b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="20" y="29" fill="#bbeb8f" font-size="11" font-family="monospace">VITEST / UNIT TESTING</text><text x="22" y="47" fill="#83ad7d" font-size="8" font-family="monospace">TEST → DEBUG → REGRESSION</text></svg>`;
+}
+
 // Isometric, schematic visualization of the educational TwinTrust telemetry pipeline.
 function twintrustVisual(){
  return `<svg class="twintrust-scene" viewBox="0 0 360 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated schematic of BME280 sensor readings flowing through STM32, MQTT and data-quality dashboard"><defs><linearGradient id="ttchip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fde83"/><stop offset="1" stop-color="#356f4b"/></linearGradient></defs><path d="M17 140l158-77 166 64-157 59z" fill="#87b7610a" stroke="#8abf6240"/><g class="tt-float"><path d="M20 97l70-35 64 26-71 38z" fill="#23563c" stroke="#94cc78"/><path d="M20 97v15l63 31v-17z" fill="#123628" stroke="#63875b"/><path d="M83 126v17l71-39V88z" fill="#1b452f" stroke="#63875b"/><path d="M46 96l37-19 40 16-39 21z" fill="url(#ttchip)" stroke="#d8ecb7"/><text x="55" y="98" font-size="9" fill="#183727" font-weight="bold">BME280</text></g><path class="tt-stream" d="M154 107h31l18-22h23" stroke="#d4ff70" stroke-width="2.5" fill="none" stroke-dasharray="5 6"/><g class="tt-float"><path d="M207 60l51-25 61 27-52 27z" fill="#245c3d" stroke="#a5d48a"/><path d="M207 60v32l60 30V89z" fill="#193d29" stroke="#85ab6e"/><path d="M267 89v33l52-28V62z" fill="#2b5940" stroke="#85ab6e"/><text x="238" y="74" font-size="10" fill="#e9ffd3" font-weight="bold">STM32</text></g><path class="tt-stream" d="M265 123v12h-81v11" stroke="#d4ff70" stroke-width="2.5" fill="none" stroke-dasharray="5 6"/><g><rect x="89" y="143" width="175" height="35" rx="5" fill="#12291d" stroke="#a0cf76"/><text x="102" y="155" font-size="8" fill="#d4ff70">MQTT / DATA QUALITY</text><path d="M102 166h18l6-7 7 12 9-10 10 5 11-7 10 7 10-5 14 4 11-8 10 8 13-6" stroke="#b6e879" stroke-width="1.8" fill="none"/></g><text x="20" y="28" font-size="11" fill="#d4ff70" font-family="monospace">TWINTRUST / SENSOR TELEMETRY</text><text x="24" y="48" font-size="8" fill="#a1c395" font-family="monospace">I2C → STM32 → MQTT → CHECKS</text></svg>`;
 }
 
 const grid=document.getElementById('project-grid');
-function projectCard(p,i){return `<article class="project-card reveal" data-category="${p.type}"><div class="project-visual"><span class="visual-label">${p.label}</span>${p.visual==='twintrust'?twintrustVisual():['boost','ev'].includes(p.visual)?energyProjectVisual(p.visual):['arduino-lab','nfc-attendance'].includes(p.visual)?newProjectVisual(p.visual):p.type==='foundation'?foundationVisual(p.visual):p.type==='peripherals'?peripheralVisual(p.visual):p.type==='drivers'?driverVisual(p.visual):['rtos','protocols'].includes(p.type)?systemProjectVisual(p.id):p.type==='ml'?mlProjectVisual(p.id):visual(p.visual)}<span class="visual-caption">ILLUSTRATIVE ${p.visual==='motion'||p.visual==='thermal'?'SIGNAL':'WORKFLOW'}</span></div><div class="project-body"><span class="project-index">${String(i+1).padStart(2,'0')} / ${p.label}</span><h4>${p.name}</h4><p>${p.description}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="project-links"><button type="button" data-project="${p.id}" aria-label="Read project notes for ${p.name}">Project notes ↗</button>${p.repo?`<a href="https://github.com/nirzor-deb-25/${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="View ${p.name} repository on GitHub">GitHub ↗</a>`:`<span class="repo-pending">Repository link pending</span>`}</div></div></article>`;}
+function projectCard(p,i){return `<article class="project-card reveal" data-category="${p.type}"><div class="project-visual"><span class="visual-label">${p.label}</span>${p.visual==='testing'?softwareTestingVisual():p.visual==='twintrust'?twintrustVisual():['boost','ev'].includes(p.visual)?energyProjectVisual(p.visual):['arduino-lab','nfc-attendance'].includes(p.visual)?newProjectVisual(p.visual):p.type==='foundation'?foundationVisual(p.visual):p.type==='peripherals'?peripheralVisual(p.visual):p.type==='drivers'?driverVisual(p.visual):['rtos','protocols'].includes(p.type)?systemProjectVisual(p.id):p.type==='ml'?mlProjectVisual(p.id):visual(p.visual)}<span class="visual-caption">ILLUSTRATIVE ${p.visual==='motion'||p.visual==='thermal'?'SIGNAL':'WORKFLOW'}</span></div><div class="project-body"><span class="project-index">${String(i+1).padStart(2,'0')} / ${p.label}</span><h4>${p.name}</h4><p>${p.description}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="project-links"><button type="button" data-project="${p.id}" aria-label="Read project notes for ${p.name}">Project notes ↗</button>${p.repo?`<a href="https://github.com/nirzor-deb-25/${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="View ${p.name} repository on GitHub">GitHub ↗</a>`:`<span class="repo-pending">Repository link pending</span>`}</div></div></article>`;}
 if(grid){
 grid.innerHTML=projectGroups.map(group=>{
   const items=projects.filter(p=>p.type===group.id);

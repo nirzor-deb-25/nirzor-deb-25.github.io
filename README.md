@@ -10,7 +10,7 @@
 
 I'm Nirzor Deb, an engineering student at **LAB University of Applied Sciences, Finland**, focused on **embedded systems, low-level firmware, IoT and on-device intelligence**.
 
-This website brings together **14 selected projects and 2 learning projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, real-time systems, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
+This website brings together **11 selected projects and 6 learning projects** involving embedded C, STM32/ARM Cortex-M microcontrollers, peripheral drivers, real-time systems, connected sensors and exploratory machine-learning applications. The goal is to make the technical work easy to navigate, review and discuss — from implementation decisions to testing and limitations.
 
 I am interested in **embedded software and firmware internship opportunities**, as well as industry-oriented bachelor's thesis projects.
 
@@ -20,17 +20,22 @@ I am interested in **embedded software and firmware internship opportunities**, 
 
 | Section | Contents |
 | --- | --- |
-| [Projects](https://nirzor-deb-25.github.io/projects.html) | 14 selected projects across six categories |
-| [Learning](https://nirzor-deb-25.github.io/learning.html) | 2 educational projects, certificates, training and future learning goals |
-| **Total** | **16 projects and experiments** |
+| [Projects](https://nirzor-deb-25.github.io/projects.html) | 11 selected projects across seven categories |
+| [Learning](https://nirzor-deb-25.github.io/learning.html) | 6 educational projects, certificates, training and future learning goals |
+| **Total** | **17 projects and experiments** |
 
 ## Selected engineering projects
+
+### 00 — Software testing & quality assurance
+
+| Project | Focus | Source |
+| --- | --- | --- |
+| **Utility Library Testing & CI/CD Automation** | 106 Vitest tests for 10 JavaScript utility functions, boundary/regression testing and four defect fixes; CI/CD and coverage integration in progress | [Repository](https://github.com/nirzor-deb-25/utility-library-testing) |
 
 ### 01 — C programming & low-level fundamentals
 
 | Project | Focus | Source |
 | --- | --- | --- |
-| **Custom Memory Allocator in C** | Memory pools, heap allocation, splitting/coalescing and allocator testing | [Repository](https://github.com/nirzor-deb-25/embedded-c-memory-allocator-) |
 | **Register-Level LED & Button Control** | STM32F407 GPIO, RCC, memory-mapped I/O, register-level control and debouncing | [Repository](https://github.com/nirzor-deb-25/stm32_register_led_button) |
 
 ### 02 — STM32 peripherals & firmware
@@ -66,11 +71,8 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | Project | Focus | Source |
 | --- | --- | --- |
 | **STM32 MotionSense** | Accelerometer-based motion classification and on-device ML exploration | [Repository](https://github.com/nirzor-deb-25/stm32-motionsense) |
-| **STM32 MachineGuard Lite** | Vibration analysis and anomaly-detection exploration | [Repository](https://github.com/nirzor-deb-25/stm32-machineguard-lite) |
-| **BoostConverterML** | ML-based analysis using simulated boost-converter data; not a validated physical closed-loop controller | [Repository](https://github.com/nirzor-deb-25/BoostConverterML) |
-| **STM32-EV-Climbing-Power-ML** | Experimental EV climbing-power estimation using synthetic acceleration inputs | [Repository](https://github.com/nirzor-deb-25/STM32-EV-Climbing-Power-ML) |
 
-**Total: 14 selected projects.** Project maturity, hardware verification and test coverage vary; consult each repository for the available evidence.
+**Total: 11 selected projects.** Project maturity, hardware verification and test coverage vary; consult each repository for the available evidence.
 
 ## Learning projects & experiments
 
@@ -79,7 +81,12 @@ I am interested in **embedded software and firmware internship opportunities**, 
 | **TwinTrust — IoT Data Quality & Digital Twins** | STM32F407, BME280 and MQTT; sensor noise, filtering, missing or stale data and basic forecasting | [Repository](https://github.com/nirzor-deb-25/twintrust-project) |
 | **STM32 ThermalPredict** | BME280 measurements, ridge regression, temperature forecasting and on-device verification | [Repository](https://github.com/nirzor-deb-25/stm32-thermalpredict) |
 
-These two educational prototypes are displayed in [Learning Projects & Experiments](https://nirzor-deb-25.github.io/learning.html#learning-projects-title), rather than the selected engineering projects gallery. Both retain their original repository links and project notes.
+| **Custom Memory Allocator in C** | Memory pools, heap allocation, splitting/coalescing and allocator testing | [Repository](https://github.com/nirzor-deb-25/embedded-c-memory-allocator-) |
+| **BoostConverterML** | ML-based analysis using simulated boost-converter data; not a validated physical closed-loop controller | [Repository](https://github.com/nirzor-deb-25/BoostConverterML) |
+| **STM32-EV-Climbing-Power-ML** | Experimental EV climbing-power estimation using synthetic acceleration inputs | [Repository](https://github.com/nirzor-deb-25/STM32-EV-Climbing-Power-ML) |
+| **STM32 MachineGuard Lite** | STM32 sensor and anomaly-detection learning project; consult the repository for implementation details | [Repository](https://github.com/nirzor-deb-25/stm32-machineguard-lite) |
+
+These six learning projects are displayed in [Learning Projects & Experiments](https://nirzor-deb-25.github.io/learning.html#learning-projects-title), rather than the selected engineering projects gallery. They retain their repository links and project notes.
 
 ## Technical areas
 
@@ -87,6 +94,7 @@ These two educational prototypes are displayed in [Learning Projects & Experimen
 - **Microcontrollers:** STM32F407 / ARM Cortex-M4, peripheral registers, clocks, GPIO, timers, UART, SPI, DMA and interrupts.
 - **Real-time firmware:** FreeRTOS, task scheduling, synchronization and embedded sensor workflows.
 - **Debugging and tools:** STM32CubeIDE, GCC, GDB, ST-LINK/SWD, Git and GitHub.
+- **Software testing:** Vitest unit tests, boundary cases, regression testing, defect tracking and GitHub Actions integration in progress.
 - **IoT and experimentation:** ESP32/Arduino-related work, NFC, sensor-data handling, Wokwi simulation and introductory embedded ML.
 
 The list reflects the subject areas represented by the portfolio. It is **not** a claim of expert proficiency in every technology.
